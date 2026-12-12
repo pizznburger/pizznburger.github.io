@@ -801,6 +801,28 @@ img {
     font-style: normal;
 }
 
+.menu-item-tailles {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-item-tailles li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 6px 0;
+    border-top: 1px dashed rgba(255, 255, 255, 0.12);
+    font-family: 'Caveat', cursive;
+    font-size: 1.3rem;
+    color: var(--text-light);
+}
+
+.menu-item-tailles li:first-child {
+    border-top: none;
+    padding-top: 0;
+}
+
 .menu-note {
     text-align: center;
     padding: 20px;
