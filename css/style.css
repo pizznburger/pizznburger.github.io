@@ -285,7 +285,7 @@ img {
     border-radius: 999px;
     background-color: rgba(198, 58, 42, 0.9);
     color: var(--white);
-    font-size: clamp(0.5rem, 2.5vw, 0.92rem);
+    font-size: clamp(0.44rem, 2.25vw, 0.92rem);
     font-weight: 600;
     letter-spacing: 0.4px;
     white-space: nowrap;
