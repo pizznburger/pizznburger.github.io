@@ -1023,6 +1023,21 @@ img {
     margin-bottom: 40px;
 }
 
+.entreprises-engagements p {
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    margin: 15px 0;
+    line-height: 1.7;
+}
+
+.engagements-list.sans-coche li {
+    padding-left: 0;
+}
+
+.engagements-list.sans-coche li::before {
+    content: none;
+}
+
 .entreprises-engagements h2 {
     font-size: 1.5rem;
     color: var(--white);
